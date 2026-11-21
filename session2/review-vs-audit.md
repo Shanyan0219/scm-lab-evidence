@@ -1,0 +1,3 @@
+# Code Review vs. Formal Configuration Audit
+
+A code review, like the self-review I performed on Pull Request #2 to check that `session2/traceability-note.md` met the Issue #1 criteria, is a lightweight, continuous peer check focused on improving the quality of a single proposed change. In contrast, a formal configuration audit is a planned, independent verification usually performed before a major release or baseline. Specifically, a Functional Configuration Audit (FCA) verifies that the product satisfies all its requirements, while a Physical Configuration Audit (PCA) confirms that the built product matches its technical documentation.
